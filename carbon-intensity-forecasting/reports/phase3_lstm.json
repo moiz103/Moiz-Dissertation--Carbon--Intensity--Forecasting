@@ -1,0 +1,6 @@
+{
+  "epochs_run": 19,
+  "best_val_loss_scaled": 0.3116,
+  "train_samples": 4044,
+  "minutes": 3.9
+}

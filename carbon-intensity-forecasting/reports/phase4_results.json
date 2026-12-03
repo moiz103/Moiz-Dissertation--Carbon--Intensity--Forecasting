@@ -1,0 +1,1041 @@
+{
+  "test_period": [
+    "2025-10-16",
+    "2026-10-16"
+  ],
+  "scores": {
+    "short_range": {
+      "rows": 35038,
+      "issues": 365,
+      "overall": [
+        {
+          "model": "seasonal_naive",
+          "MAE": 53.6,
+          "RMSE": 67.66,
+          "MAPE": 54.26,
+          "n": 35038
+        },
+        {
+          "model": "daily_naive",
+          "MAE": 48.25,
+          "RMSE": 61.97,
+          "MAPE": 48.95,
+          "n": 35038
+        },
+        {
+          "model": "sarimax",
+          "MAE": 38.49,
+          "RMSE": 49.55,
+          "MAPE": 39.8,
+          "n": 35038
+        },
+        {
+          "model": "xgb",
+          "MAE": 19.86,
+          "RMSE": 25.15,
+          "MAPE": 19.73,
+          "n": 35038
+        },
+        {
+          "model": "lstm",
+          "MAE": 21.28,
+          "RMSE": 28.19,
+          "MAPE": 21.32,
+          "n": 35038
+        },
+        {
+          "model": "neso_archived",
+          "MAE": 10.01,
+          "RMSE": 14.47,
+          "MAPE": 9.63,
+          "n": 35038
+        }
+      ],
+      "by_horizon": [
+        {
+          "horizon": "0-6h",
+          "model": "seasonal_naive",
+          "MAE": 50.19,
+          "RMSE": 63.24,
+          "MAPE": 50.57,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "daily_naive",
+          "MAE": 45.25,
+          "RMSE": 58.12,
+          "MAPE": 46.65,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "sarimax",
+          "MAE": 15.07,
+          "RMSE": 20.94,
+          "MAPE": 14.36,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "xgb",
+          "MAE": 16.24,
+          "RMSE": 20.4,
+          "MAPE": 15.9,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "lstm",
+          "MAE": 13.17,
+          "RMSE": 17.21,
+          "MAPE": 13.28,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "neso_archived",
+          "MAE": 10.29,
+          "RMSE": 14.07,
+          "MAPE": 10.27,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "seasonal_naive",
+          "MAE": 54.85,
+          "RMSE": 68.92,
+          "MAPE": 50.11,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "daily_naive",
+          "MAE": 49.39,
+          "RMSE": 62.66,
+          "MAPE": 45.03,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "sarimax",
+          "MAE": 34.98,
+          "RMSE": 43.83,
+          "MAPE": 31.46,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "xgb",
+          "MAE": 20.02,
+          "RMSE": 25.46,
+          "MAPE": 17.42,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "lstm",
+          "MAE": 19.55,
+          "RMSE": 25.92,
+          "MAPE": 16.71,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "neso_archived",
+          "MAE": 11.3,
+          "RMSE": 16.08,
+          "MAPE": 9.84,
+          "n": 4380
+        },
+        {
+          "horizon": "12-24h",
+          "model": "seasonal_naive",
+          "MAE": 54.78,
+          "RMSE": 69.21,
+          "MAPE": 58.17,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "daily_naive",
+          "MAE": 49.16,
+          "RMSE": 63.46,
+          "MAPE": 52.0,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "sarimax",
+          "MAE": 39.05,
+          "RMSE": 48.9,
+          "MAPE": 42.47,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "xgb",
+          "MAE": 20.41,
+          "RMSE": 25.75,
+          "MAPE": 21.27,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "lstm",
+          "MAE": 22.37,
+          "RMSE": 29.43,
+          "MAPE": 23.41,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "neso_archived",
+          "MAE": 9.24,
+          "RMSE": 13.78,
+          "MAPE": 9.18,
+          "n": 8759
+        },
+        {
+          "horizon": "24-36h",
+          "model": "seasonal_naive",
+          "MAE": 52.47,
+          "RMSE": 66.1,
+          "MAPE": 50.38,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "daily_naive",
+          "MAE": 47.33,
+          "RMSE": 60.43,
+          "MAPE": 45.86,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "sarimax",
+          "MAE": 43.98,
+          "RMSE": 54.13,
+          "MAPE": 42.89,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "xgb",
+          "MAE": 19.49,
+          "RMSE": 24.76,
+          "MAPE": 18.46,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "lstm",
+          "MAE": 22.3,
+          "RMSE": 28.99,
+          "MAPE": 21.7,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "neso_archived",
+          "MAE": 10.8,
+          "RMSE": 15.15,
+          "MAPE": 10.08,
+          "n": 8760
+        },
+        {
+          "horizon": "36-48h",
+          "model": "seasonal_naive",
+          "MAE": 54.63,
+          "RMSE": 69.13,
+          "MAPE": 58.15,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "daily_naive",
+          "MAE": 49.2,
+          "RMSE": 63.48,
+          "MAPE": 52.11,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "sarimax",
+          "MAE": 45.92,
+          "RMSE": 57.61,
+          "MAPE": 50.93,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "xgb",
+          "MAE": 21.4,
+          "RMSE": 26.86,
+          "MAPE": 22.54,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "lstm",
+          "MAE": 24.07,
+          "RMSE": 31.45,
+          "MAPE": 25.16,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "neso_archived",
+          "MAE": 9.22,
+          "RMSE": 13.77,
+          "MAPE": 9.19,
+          "n": 8759
+        }
+      ],
+      "by_season": {
+        "DJF": {
+          "seasonal_naive": 55.07,
+          "daily_naive": 49.66,
+          "sarimax": 39.12,
+          "xgb": 19.28,
+          "lstm": 20.82
+        },
+        "JJA": {
+          "seasonal_naive": 43.32,
+          "daily_naive": 44.86,
+          "sarimax": 36.31,
+          "xgb": 21.46,
+          "lstm": 23.64
+        },
+        "MAM": {
+          "seasonal_naive": 52.91,
+          "daily_naive": 47.65,
+          "sarimax": 35.52,
+          "xgb": 18.7,
+          "lstm": 19.37
+        },
+        "SON": {
+          "seasonal_naive": 63.23,
+          "daily_naive": 50.9,
+          "sarimax": 43.09,
+          "xgb": 19.98,
+          "lstm": 21.27
+        }
+      },
+      "by_fold": {
+        "Q1": {
+          "seasonal_naive": 60.7,
+          "daily_naive": 51.41,
+          "sarimax": 43.01,
+          "xgb": 21.3,
+          "lstm": 22.61
+        },
+        "Q2": {
+          "seasonal_naive": 60.86,
+          "daily_naive": 52.99,
+          "sarimax": 37.18,
+          "xgb": 17.95,
+          "lstm": 18.21
+        },
+        "Q3": {
+          "seasonal_naive": 44.61,
+          "daily_naive": 43.31,
+          "sarimax": 36.31,
+          "xgb": 21.07,
+          "lstm": 24.0
+        },
+        "Q4": {
+          "seasonal_naive": 48.29,
+          "daily_naive": 45.34,
+          "sarimax": 37.42,
+          "xgb": 19.08,
+          "lstm": 20.26
+        }
+      }
+    },
+    "day_ahead": {
+      "rows": 35038,
+      "issues": 365,
+      "overall": [
+        {
+          "model": "seasonal_naive",
+          "MAE": 53.6,
+          "RMSE": 67.66,
+          "MAPE": 54.26,
+          "n": 35038
+        },
+        {
+          "model": "daily_naive",
+          "MAE": 48.25,
+          "RMSE": 61.97,
+          "MAPE": 48.95,
+          "n": 35038
+        },
+        {
+          "model": "sarimax",
+          "MAE": 38.53,
+          "RMSE": 49.51,
+          "MAPE": 39.91,
+          "n": 35038
+        },
+        {
+          "model": "xgb",
+          "MAE": 20.88,
+          "RMSE": 26.86,
+          "MAPE": 20.65,
+          "n": 35038
+        },
+        {
+          "model": "lstm",
+          "MAE": 22.37,
+          "RMSE": 29.91,
+          "MAPE": 22.53,
+          "n": 35038
+        },
+        {
+          "model": "neso_archived",
+          "MAE": 10.01,
+          "RMSE": 14.47,
+          "MAPE": 9.63,
+          "n": 35038
+        }
+      ],
+      "by_horizon": [
+        {
+          "horizon": "0-6h",
+          "model": "seasonal_naive",
+          "MAE": 50.19,
+          "RMSE": 63.24,
+          "MAPE": 50.57,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "daily_naive",
+          "MAE": 45.25,
+          "RMSE": 58.12,
+          "MAPE": 46.65,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "sarimax",
+          "MAE": 15.08,
+          "RMSE": 20.9,
+          "MAPE": 14.43,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "xgb",
+          "MAE": 16.64,
+          "RMSE": 20.97,
+          "MAPE": 16.09,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "lstm",
+          "MAE": 13.94,
+          "RMSE": 18.34,
+          "MAPE": 14.0,
+          "n": 4380
+        },
+        {
+          "horizon": "0-6h",
+          "model": "neso_archived",
+          "MAE": 10.29,
+          "RMSE": 14.07,
+          "MAPE": 10.27,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "seasonal_naive",
+          "MAE": 54.85,
+          "RMSE": 68.92,
+          "MAPE": 50.11,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "daily_naive",
+          "MAE": 49.39,
+          "RMSE": 62.66,
+          "MAPE": 45.03,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "sarimax",
+          "MAE": 35.02,
+          "RMSE": 43.85,
+          "MAPE": 31.59,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "xgb",
+          "MAE": 21.47,
+          "RMSE": 27.26,
+          "MAPE": 18.42,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "lstm",
+          "MAE": 20.33,
+          "RMSE": 26.89,
+          "MAPE": 17.22,
+          "n": 4380
+        },
+        {
+          "horizon": "6-12h",
+          "model": "neso_archived",
+          "MAE": 11.3,
+          "RMSE": 16.08,
+          "MAPE": 9.84,
+          "n": 4380
+        },
+        {
+          "horizon": "12-24h",
+          "model": "seasonal_naive",
+          "MAE": 54.78,
+          "RMSE": 69.21,
+          "MAPE": 58.17,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "daily_naive",
+          "MAE": 49.16,
+          "RMSE": 63.46,
+          "MAPE": 52.0,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "sarimax",
+          "MAE": 39.14,
+          "RMSE": 48.94,
+          "MAPE": 42.59,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "xgb",
+          "MAE": 21.01,
+          "RMSE": 26.68,
+          "MAPE": 21.62,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "lstm",
+          "MAE": 22.71,
+          "RMSE": 29.84,
+          "MAPE": 23.7,
+          "n": 8759
+        },
+        {
+          "horizon": "12-24h",
+          "model": "neso_archived",
+          "MAE": 9.24,
+          "RMSE": 13.78,
+          "MAPE": 9.18,
+          "n": 8759
+        },
+        {
+          "horizon": "24-36h",
+          "model": "seasonal_naive",
+          "MAE": 52.47,
+          "RMSE": 66.1,
+          "MAPE": 50.38,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "daily_naive",
+          "MAE": 47.33,
+          "RMSE": 60.43,
+          "MAPE": 45.86,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "sarimax",
+          "MAE": 43.97,
+          "RMSE": 54.06,
+          "MAPE": 42.91,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "xgb",
+          "MAE": 20.69,
+          "RMSE": 26.86,
+          "MAPE": 19.63,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "lstm",
+          "MAE": 23.91,
+          "RMSE": 31.12,
+          "MAPE": 23.26,
+          "n": 8760
+        },
+        {
+          "horizon": "24-36h",
+          "model": "neso_archived",
+          "MAE": 10.8,
+          "RMSE": 15.15,
+          "MAPE": 10.08,
+          "n": 8760
+        },
+        {
+          "horizon": "36-48h",
+          "model": "seasonal_naive",
+          "MAE": 54.63,
+          "RMSE": 69.13,
+          "MAPE": 58.15,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "daily_naive",
+          "MAE": 49.2,
+          "RMSE": 63.48,
+          "MAPE": 52.11,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "sarimax",
+          "MAE": 45.96,
+          "RMSE": 57.52,
+          "MAPE": 51.11,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "xgb",
+          "MAE": 22.75,
+          "RMSE": 29.35,
+          "MAPE": 24.08,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "lstm",
+          "MAE": 25.72,
+          "RMSE": 34.51,
+          "MAPE": 27.53,
+          "n": 8759
+        },
+        {
+          "horizon": "36-48h",
+          "model": "neso_archived",
+          "MAE": 9.22,
+          "RMSE": 13.77,
+          "MAPE": 9.19,
+          "n": 8759
+        }
+      ],
+      "by_season": {
+        "DJF": {
+          "seasonal_naive": 55.07,
+          "daily_naive": 49.66,
+          "sarimax": 39.08,
+          "xgb": 21.46,
+          "lstm": 23.06
+        },
+        "JJA": {
+          "seasonal_naive": 43.32,
+          "daily_naive": 44.86,
+          "sarimax": 36.45,
+          "xgb": 21.94,
+          "lstm": 24.17
+        },
+        "MAM": {
+          "seasonal_naive": 52.91,
+          "daily_naive": 47.65,
+          "sarimax": 35.49,
+          "xgb": 19.41,
+          "lstm": 19.87
+        },
+        "SON": {
+          "seasonal_naive": 63.23,
+          "daily_naive": 50.9,
+          "sarimax": 43.16,
+          "xgb": 20.7,
+          "lstm": 22.4
+        }
+      },
+      "by_fold": {
+        "Q1": {
+          "seasonal_naive": 60.7,
+          "daily_naive": 51.41,
+          "sarimax": 43.01,
+          "xgb": 23.39,
+          "lstm": 25.33
+        },
+        "Q2": {
+          "seasonal_naive": 60.86,
+          "daily_naive": 52.99,
+          "sarimax": 37.22,
+          "xgb": 18.87,
+          "lstm": 19.48
+        },
+        "Q3": {
+          "seasonal_naive": 44.61,
+          "daily_naive": 43.31,
+          "sarimax": 36.39,
+          "xgb": 21.69,
+          "lstm": 24.52
+        },
+        "Q4": {
+          "seasonal_naive": 48.29,
+          "daily_naive": 45.34,
+          "sarimax": 37.45,
+          "xgb": 19.53,
+          "lstm": 20.1
+        }
+      }
+    }
+  },
+  "diebold_mariano": {
+    "short_range": {
+      "xgb_vs_lstm": {
+        "mean_diff": -1.42,
+        "dm": -2.23,
+        "p": 0.026357258131327325,
+        "days": 365
+      },
+      "xgb_vs_sarimax": {
+        "mean_diff": -18.637,
+        "dm": -15.275,
+        "p": 4.706321620447922e-41,
+        "days": 365
+      },
+      "lstm_vs_sarimax": {
+        "mean_diff": -17.217,
+        "dm": -12.427,
+        "p": 8.490494657385085e-30,
+        "days": 365
+      },
+      "xgb_vs_daily_naive": {
+        "mean_diff": -28.394,
+        "dm": -16.392,
+        "p": 1.2791317773838837e-45,
+        "days": 365
+      },
+      "lstm_vs_daily_naive": {
+        "mean_diff": -26.974,
+        "dm": -14.282,
+        "p": 4.7122710664308995e-37,
+        "days": 365
+      },
+      "sarimax_vs_daily_naive": {
+        "mean_diff": -9.757,
+        "dm": -6.048,
+        "p": 3.646116531205277e-09,
+        "days": 365
+      }
+    },
+    "day_ahead": {
+      "xgb_vs_lstm": {
+        "mean_diff": -1.493,
+        "dm": -2.396,
+        "p": 0.017100928353189403,
+        "days": 365
+      },
+      "xgb_vs_sarimax": {
+        "mean_diff": -17.655,
+        "dm": -14.059,
+        "p": 3.6628979393614256e-36,
+        "days": 365
+      },
+      "lstm_vs_sarimax": {
+        "mean_diff": -16.162,
+        "dm": -11.703,
+        "p": 4.520057698159276e-27,
+        "days": 365
+      },
+      "xgb_vs_daily_naive": {
+        "mean_diff": -27.375,
+        "dm": -15.766,
+        "p": 4.721332015240341e-43,
+        "days": 365
+      },
+      "lstm_vs_daily_naive": {
+        "mean_diff": -25.882,
+        "dm": -13.648,
+        "p": 1.5477913399347888e-34,
+        "days": 365
+      },
+      "sarimax_vs_daily_naive": {
+        "mean_diff": -9.72,
+        "dm": -6.013,
+        "p": 4.438636324555151e-09,
+        "days": 365
+      }
+    },
+    "xgb_short_range_vs_day_ahead": {
+      "mean_diff": -1.019,
+      "dm": -4.176,
+      "p": 3.7147971274089045e-05,
+      "days": 365
+    },
+    "lstm_short_range_vs_day_ahead": {
+      "mean_diff": -1.091,
+      "dm": -3.79,
+      "p": 0.00017597523168171755,
+      "days": 365
+    }
+  },
+  "load_shifting_day_ahead": {
+    "daytime": {
+      "days": 365,
+      "mean_intensity": {
+        "fixed": 106.08,
+        "oracle": 97.12,
+        "seasonal_naive": 101.78,
+        "daily_naive": 101.95,
+        "sarimax": 99.95,
+        "xgb": 100.33,
+        "lstm": 99.84,
+        "neso_archived": 98.95
+      },
+      "saving_vs_fixed_pct": {
+        "fixed": 0.0,
+        "oracle": 8.45,
+        "seasonal_naive": 4.06,
+        "daily_naive": 3.9,
+        "sarimax": 5.78,
+        "xgb": 5.42,
+        "lstm": 5.88,
+        "neso_archived": 6.72
+      },
+      "capture_of_oracle_pct": {
+        "fixed": 0.0,
+        "oracle": 100.0,
+        "seasonal_naive": 48.0,
+        "daily_naive": 46.1,
+        "sarimax": 68.4,
+        "xgb": 64.1,
+        "lstm": 69.6,
+        "neso_archived": 79.6
+      },
+      "kg_co2_saved_per_year_vs_fixed": {
+        "fixed": 0.0,
+        "oracle": 72.6,
+        "seasonal_naive": 34.9,
+        "daily_naive": 33.5,
+        "sarimax": 49.7,
+        "xgb": 46.6,
+        "lstm": 50.6,
+        "neso_archived": 57.8
+      }
+    },
+    "overnight": {
+      "days": 365,
+      "mean_intensity": {
+        "fixed": 149.31,
+        "oracle": 105.13,
+        "seasonal_naive": 115.61,
+        "daily_naive": 117.48,
+        "sarimax": 113.83,
+        "xgb": 110.25,
+        "lstm": 110.25,
+        "neso_archived": 108.06
+      },
+      "saving_vs_fixed_pct": {
+        "fixed": 0.0,
+        "oracle": 29.58,
+        "seasonal_naive": 22.57,
+        "daily_naive": 21.31,
+        "sarimax": 23.76,
+        "xgb": 26.16,
+        "lstm": 26.16,
+        "neso_archived": 27.63
+      },
+      "capture_of_oracle_pct": {
+        "fixed": 0.0,
+        "oracle": 100.0,
+        "seasonal_naive": 76.3,
+        "daily_naive": 72.0,
+        "sarimax": 80.3,
+        "xgb": 88.4,
+        "lstm": 88.4,
+        "neso_archived": 93.4
+      },
+      "kg_co2_saved_per_year_vs_fixed": {
+        "fixed": 0.0,
+        "oracle": 357.9,
+        "seasonal_naive": 273.0,
+        "daily_naive": 257.9,
+        "sarimax": 287.4,
+        "xgb": 316.5,
+        "lstm": 316.5,
+        "neso_archived": 334.3
+      }
+    }
+  },
+  "load_shifting_short_range": {
+    "daytime": {
+      "days": 365,
+      "mean_intensity": {
+        "fixed": 106.08,
+        "oracle": 97.12,
+        "seasonal_naive": 101.78,
+        "daily_naive": 101.95,
+        "sarimax": 99.87,
+        "xgb": 99.77,
+        "lstm": 99.47,
+        "neso_archived": 98.95
+      },
+      "saving_vs_fixed_pct": {
+        "fixed": 0.0,
+        "oracle": 8.45,
+        "seasonal_naive": 4.06,
+        "daily_naive": 3.9,
+        "sarimax": 5.85,
+        "xgb": 5.96,
+        "lstm": 6.23,
+        "neso_archived": 6.72
+      },
+      "capture_of_oracle_pct": {
+        "fixed": 0.0,
+        "oracle": 100.0,
+        "seasonal_naive": 48.0,
+        "daily_naive": 46.1,
+        "sarimax": 69.3,
+        "xgb": 70.5,
+        "lstm": 73.7,
+        "neso_archived": 79.6
+      },
+      "kg_co2_saved_per_year_vs_fixed": {
+        "fixed": 0.0,
+        "oracle": 72.6,
+        "seasonal_naive": 34.9,
+        "daily_naive": 33.5,
+        "sarimax": 50.3,
+        "xgb": 51.2,
+        "lstm": 53.5,
+        "neso_archived": 57.8
+      }
+    },
+    "overnight": {
+      "days": 365,
+      "mean_intensity": {
+        "fixed": 149.31,
+        "oracle": 105.13,
+        "seasonal_naive": 115.61,
+        "daily_naive": 117.48,
+        "sarimax": 113.95,
+        "xgb": 109.77,
+        "lstm": 110.14,
+        "neso_archived": 108.06
+      },
+      "saving_vs_fixed_pct": {
+        "fixed": 0.0,
+        "oracle": 29.58,
+        "seasonal_naive": 22.57,
+        "daily_naive": 21.31,
+        "sarimax": 23.68,
+        "xgb": 26.48,
+        "lstm": 26.23,
+        "neso_archived": 27.63
+      },
+      "capture_of_oracle_pct": {
+        "fixed": 0.0,
+        "oracle": 100.0,
+        "seasonal_naive": 76.3,
+        "daily_naive": 72.0,
+        "sarimax": 80.0,
+        "xgb": 89.5,
+        "lstm": 88.7,
+        "neso_archived": 93.4
+      },
+      "kg_co2_saved_per_year_vs_fixed": {
+        "fixed": 0.0,
+        "oracle": 357.9,
+        "seasonal_naive": 273.0,
+        "daily_naive": 257.9,
+        "sarimax": 286.5,
+        "xgb": 320.3,
+        "lstm": 317.3,
+        "neso_archived": 334.3
+      }
+    }
+  },
+  "shap": {
+    "rows_explained": 8832,
+    "top_features": {
+      "wind_power_proxy": 15.545999526977539,
+      "y_same_time_mean_2to7d": 10.298999786376953,
+      "y_mean_3h": 7.960999965667725,
+      "wind_offshore": 7.534999847412109,
+      "doy_cos": 6.465000152587891,
+      "wind_irish_sea": 6.254000186920166,
+      "dow": 6.164000034332275,
+      "share_solar_last": 5.236000061035156,
+      "hour_sin": 5.210999965667725,
+      "y_last": 5.144000053405762,
+      "share_imports_last": 5.132999897003174,
+      "solar_radiation": 4.275000095367432,
+      "hour_local": 3.4010000228881836,
+      "is_weekend": 3.2860000133514404,
+      "wind_east_anglia_offshore": 3.071000099182129
+    },
+    "share_by_horizon_pct": {
+      "(0, 6]": {
+        "Recent intensity": 21.600000381469727,
+        "Fuel mix at issue": 10.300000190734863,
+        "Wind forecast": 29.0,
+        "Solar and cloud forecast": 13.100000381469727,
+        "Temperature forecast": 2.0999999046325684,
+        "Calendar and horizon": 23.899999618530273
+      },
+      "(6, 12]": {
+        "Recent intensity": 19.0,
+        "Fuel mix at issue": 13.600000381469727,
+        "Wind forecast": 34.900001525878906,
+        "Solar and cloud forecast": 6.0,
+        "Temperature forecast": 2.799999952316284,
+        "Calendar and horizon": 23.700000762939453
+      },
+      "(12, 24]": {
+        "Recent intensity": 21.799999237060547,
+        "Fuel mix at issue": 12.399999618530273,
+        "Wind forecast": 32.70000076293945,
+        "Solar and cloud forecast": 8.199999809265137,
+        "Temperature forecast": 2.0999999046325684,
+        "Calendar and horizon": 22.799999237060547
+      },
+      "(24, 36]": {
+        "Recent intensity": 19.799999237060547,
+        "Fuel mix at issue": 12.199999809265137,
+        "Wind forecast": 31.5,
+        "Solar and cloud forecast": 10.699999809265137,
+        "Temperature forecast": 2.200000047683716,
+        "Calendar and horizon": 23.600000381469727
+      },
+      "(36, 48]": {
+        "Recent intensity": 21.5,
+        "Fuel mix at issue": 12.699999809265137,
+        "Wind forecast": 31.200000762939453,
+        "Solar and cloud forecast": 8.699999809265137,
+        "Temperature forecast": 2.0999999046325684,
+        "Calendar and horizon": 23.700000762939453
+      }
+    },
+    "plausibility": {
+      "corr_wind_power_proxy_vs_its_shap": -0.957,
+      "corr_y_last_vs_its_shap": 0.905,
+      "corr_solar_radiation_vs_its_shap": -0.963
+    }
+  }
+}
